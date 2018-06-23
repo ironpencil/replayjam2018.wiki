@@ -4,5 +4,5 @@
   - [ ] Player jump
   - [ ] Player attack
 - [ ] UI sounds
-* - [ ] Start game
-* - [ ] Victory
+  - [ ] Start game
+  - [ ] Victory
