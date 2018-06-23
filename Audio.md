@@ -3,6 +3,7 @@
 - [ ] Game sounds
   - [ ] Player jump
   - [ ] Player attack
+  - [ ] Ball hitting edge of arena
 - [ ] UI sounds
   - [ ] Start game
   - [ ] Victory
